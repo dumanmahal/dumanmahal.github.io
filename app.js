@@ -340,7 +340,7 @@ const ar=()=>cv.clientWidth/cv.clientHeight,fit=k=>Math.max(1,k/ar());
 function merkez(a,y=0){return a.hit.getWorldPosition(V3()).add(V3(0,y-1.27,0))}
 function disYon(a){const L=BLK[a.b].g,d=V3(0,0,0);for(const[dx,dy]of CEPHE[a.b][a.k])d.add(V3(dx,0,-dy));if(d.lengthSq()<.01)d.set(0,0,1);d.transformDirection(L.matrixWorld);return Math.atan2(d.x,d.z)}
 function view(v,a=sel){const ph=ar()<.9;
- if(v==='site')return{t:V3(ph?8:5,ph?8.5:8,ph?0:-1),r:ph?138:100*fit(1.35),a:ph?.92:.86,p:ph?1.40:1.385};
+ if(v==='site')return{t:V3(ph?8:5,ph?8.5:8,ph?0:-1),r:ph?138:100*fit(1.75),a:ph?.92:.86,p:ph?1.40:1.385};
  const c=merkez(a,.9),b=disYon(a);if(ph&&v!=='kat')c.y-=.6;
  if(v==='iso')return{t:c,r:27*fit(ph?1.14:1.35),a:b,p:.74};if(v==='ust')return{t:c,r:28*fit(1.4),a:b,p:.03};if(v==='on')return{t:c,r:26*fit(1.4),a:b,p:1.2};
  const L=BLK[a.b],k=V3();L.g.localToWorld(k.set(a.b==='B'?CX:(BB[a.b][0]+BB[a.b][1])/2,a.z+.9,a.b==='B'?-CY:-(BB[a.b][2]+BB[a.b][3])/2));return{t:k,r:46*fit(1.45),a:b,p:.66}}
